@@ -9,7 +9,8 @@
       "Bash(fi)",
       "Bash(cat:*)",
       "Bash(psql:*)",
-      "Bash(npm run dev)"
+      "Bash(npm run dev)",
+      "Bash(git mv:*)"
     ]
   }
 }
