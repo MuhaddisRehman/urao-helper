@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tsx:*)",
+      "Bash(if [ -f .env ])",
+      "Bash(then echo \"✓ .env exists\")",
+      "Bash(else echo \"❌ .env file does NOT exist\")",
+      "Bash(fi)",
+      "Bash(cat:*)",
+      "Bash(psql:*)",
+      "Bash(npm run dev)"
+    ]
+  }
+}
